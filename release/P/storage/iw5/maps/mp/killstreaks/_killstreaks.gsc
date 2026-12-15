@@ -549,7 +549,8 @@ killstreakusepressed()
     var_5 = self.pers["killstreaks"][self.killstreakindexweapon].isgimme;
     last_ks_slot = self.killstreakindexweapon;
 
-    if ( !self isonground() && ( isridekillstreak( var_0 ) || iscarrykillstreak( var_0 ) ) )
+    // alchemy: ride / carry streaks (pred, reaper, recon drone...) can be used in mid air (lobby > midair streaks)
+    if ( !self isonground() && ( isridekillstreak( var_0 ) || iscarrykillstreak( var_0 ) ) && getdvar( "midairdrone" ) == "off" )
         return 0;
 
     if ( maps\mp\_utility::isusingremote() )
