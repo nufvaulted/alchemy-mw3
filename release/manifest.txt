@@ -1,5 +1,5 @@
 alchemy 2.4
-f2afd0a61e3b8eea8df362a4f162513bc1af4997147bebb0aca1d8cf74d00555|2129920|L/@self|release/L/Alchemy Launcher.exe
+347cc0cf1c45123eefcddfeeea9c4e177c9e3c674f52b05476b215cb55cfced4|2130432|L/@self|release/L/Alchemy Launcher.exe
 e|ee58144e55bdc300efb7aea6a0aa6e2741f279a1c3a8be069a07fd98474508bf|162304|L/d3d9.dll|release/E/7cac14ef776aa1e7.bin
 e|0f4c5f24a9db478b4237115e8b26e1b2948014157a5ddad493f6a9277f1b581c|53344|P/storage/iw5/scripts/mp/binds.gsc|release/E/8c62455c2f95f24a.bin
 2b2eb61fb4bc3fcf66ea87463ac0fcbd262d648a21c9bf21528c54e05a19ce09|147|P/storage/iw5/scripts/mp/bot_names.gsc|release/P/storage/iw5/scripts/mp/bot_names.gsc
@@ -97,7 +97,6 @@ f486c7c5db48c8554aa19a468bfb47ddf8f9f0ae954fc3f3fce98be1683e3eab|30562|P/storage
 3589b7787d7e00695762f7ce44645c28f0700865625e65622b355abc836dce86|64752|P/storage/iw5/maps/mp/killstreaks/_helicopter.gsc|release/P/storage/iw5/maps/mp/killstreaks/_helicopter.gsc
 cf2e67316a5e6f8a1a391103070d25eb6039a0b22f14702467461380846bc7e6|72593|P/storage/iw5/maps/mp/killstreaks/_killstreaks.gsc|release/P/storage/iw5/maps/mp/killstreaks/_killstreaks.gsc
 a556d39dda39d473cfdfffce9c2d25835f71964f7ae1fb2e827f30258957245b|10862|P/storage/iw5/maps/mp/killstreaks/_nuke.gsc|release/P/storage/iw5/maps/mp/killstreaks/_nuke.gsc
-1921c44df996cf9bf6e574a0e3882a01a594e1f679e4416ce60a0fedc9e3262b|15|P/storage/iw5/bots.txt|release/P/storage/iw5/bots.txt
 a042f5c255585ed9a901751f09d0af5267a2156b6ddb9417a2c33d69db40d04e|2073632|P/storage/iw5/images/menu_background.iwi|release/P/storage/iw5/images/menu_background.iwi
 a042f5c255585ed9a901751f09d0af5267a2156b6ddb9417a2c33d69db40d04e|2073632|P/storage/iw5/images/background_image.iwi|release/P/storage/iw5/images/background_image.iwi
 eb27c45121bccf3ca639cb0d982499344967b770c3b9f6ef09642ed58d7a107a|2073632|P/storage/iw5/images/background_image_blur_less.iwi|release/P/storage/iw5/images/background_image_blur_less.iwi
